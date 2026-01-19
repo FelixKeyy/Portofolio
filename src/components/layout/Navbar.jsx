@@ -1,6 +1,6 @@
 import { useRef, useEffect } from "react";
 import gsap from "gsap";
-import CircularText from "../ui/CircularText";
+import CircularText from '../ui/CircularText';
 
 export default function Navbar() {
   const navRef = useRef(null);
@@ -30,8 +30,6 @@ export default function Navbar() {
       </div>
 
       <div className="flex gap-10 pointer-events-auto">
-        <NavLink href="#projects">Work</NavLink>
-        <NavLink href="#contact">Contact</NavLink>
       </div>
     </nav>
   );

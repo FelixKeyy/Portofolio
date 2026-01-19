@@ -32,10 +32,10 @@ export default function Contact() {
                         </p>
 
                         <a
-                            href="mailto:hi@example.com"
+                            href="mailto:Felixkeyy18@gmail.com"
                             className="text-3xl md:text-5xl font-medium tracking-tight hover:text-zinc-500 transition-colors border-b-2 border-zinc-800 pb-2 flex items-center gap-4 group"
                         >
-                            hi@example.com
+                            Message Me
                             <svg width="32" height="32" viewBox="0 0 40 40" fill="none" xmlns="http://www.w3.org/2000/svg" className="group-hover:translate-x-2 transition-transform">
                                 <path d="M5 20H35M35 20L25 10M35 20L25 30" stroke="currentColor" strokeWidth="2.5" strokeLinecap="round" strokeLinejoin="round" />
                             </svg>
@@ -45,9 +45,9 @@ export default function Contact() {
                     <div className="flex flex-col gap-12 text-sm uppercase tracking-widest font-bold text-zinc-500">
                         <div className="flex flex-col gap-4">
                             <span className="text-[10px]">Socials</span>
-                            <a href="#" className="text-zinc-100 hover:text-zinc-500 transition-colors">Twitter</a>
-                            <a href="#" className="text-zinc-100 hover:text-zinc-500 transition-colors">LinkedIn</a>
-                            <a href="#" className="text-zinc-100 hover:text-zinc-500 transition-colors">Instagram</a>
+                            <a href="https://github.com/FelixKey" className="text-zinc-100 hover:text-zinc-500 transition-colors">GitHub</a>
+                            <a href="https://www.linkedin.com/in/felixkey/" className="text-zinc-100 hover:text-zinc-500 transition-colors">LinkedIn</a>
+                            <a href="https://www.instagram.com/felixkeyy/" className="text-zinc-100 hover:text-zinc-500 transition-colors">Instagram</a>
                         </div>
 
                         <div className="flex flex-col gap-4">
