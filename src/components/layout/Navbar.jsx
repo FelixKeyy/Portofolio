@@ -1,5 +1,6 @@
 import { useRef, useEffect } from "react";
 import gsap from "gsap";
+import CircularText from "../ui/CircularText";
 
 export default function Navbar() {
   const navRef = useRef(null);
@@ -15,14 +16,18 @@ export default function Navbar() {
   return (
     <nav
       ref={navRef}
-      className="fixed top-0 left-0 w-full z-50 flex justify-between items-center px-6 md:px-12 py-10 mix-blend-difference pointer-events-none"
+      className="fixed top-0 left-0 w-full z-100 flex justify-between items-center px-6 md:px-12 py-6 mix-blend-difference pointer-events-none"
     >
-      <a
-        href="#"
-        className="text-sm font-black tracking-tighter hover:opacity-50 transition-opacity pointer-events-auto"
-      >
-        FELIX.
-      </a>
+      <div className="pointer-events-auto">
+        <a href="#" className="block hover:opacity-70 transition-opacity">
+          <CircularText
+            text="KEY*KEY*KEY*"
+            size="60px"
+            fontSize="10px"
+            spinDuration={15}
+          />
+        </a>
+      </div>
 
       <div className="flex gap-10 pointer-events-auto">
         <NavLink href="#projects">Work</NavLink>
