@@ -1,30 +1,11 @@
 import { useRef, useEffect } from "react";
+import { Link } from "react-router-dom";
 import gsap from "gsap";
 import { ScrollTrigger } from "gsap/ScrollTrigger";
 import SplitText from "../ui/SplitText";
+import { PROJECTS } from "../../data/projects";
 
 gsap.registerPlugin(ScrollTrigger);
-
-const PROJECTS = [
-  {
-    title: "Inventory Management System",
-    category: "Web Application / React",
-    year: "2024",
-    desc: "A web-based system for managing stock, suppliers, and sales flow. Focused on efficiency and data integrity."
-  },
-  {
-    title: "Sound Classification AI",
-    category: "Machine Learning / Mobile",
-    year: "2023",
-    desc: "CNN-based environmental sound classifier optimized for mobile edge devices. High accuracy with low latency."
-  },
-  {
-    title: "Minimalist E-Commerce",
-    category: "Design / Frontend",
-    year: "2023",
-    desc: "A clean, typography-driven shopping experience built with Next.js and Tailwind CSS."
-  }
-];
 
 export default function Projects() {
   const sectionRef = useRef(null);
@@ -117,15 +98,15 @@ function ProjectItem({ project, index }) {
           </p>
 
           <div className="pt-6 animate-up">
-            <a
-              href="#"
+            <Link
+              to={`/project/${project.id}`}
               className="group/link inline-flex items-center gap-4 text-xs uppercase tracking-[0.3em] font-bold border-b border-zinc-700 pb-2 hover:border-zinc-100 transition-all duration-300"
             >
               Learn More
               <svg width="12" height="12" viewBox="0 0 10 10" fill="none" xmlns="http://www.w3.org/2000/svg" className="group-hover/link:translate-x-1 group-hover/link:-translate-y-1 transition-transform">
                 <path d="M1 9L9 1M9 1H1M9 1V9" stroke="currentColor" strokeWidth="1.5" strokeLinecap="round" strokeLinejoin="round" />
               </svg>
-            </a>
+            </Link>
           </div>
         </div>
       </div>

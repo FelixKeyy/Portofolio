@@ -54,9 +54,7 @@ export default function Hero() {
             className="flex flex-col md:flex-row gap-12 md:gap-32 items-start"
           >
             <p className="text-zinc-400 text-lg md:text-2xl leading-relaxed max-w-lg font-medium">
-              Focused on building clean, functional, and thoughtfully
-              designed digital products. I specialize in turning complex
-              problems into elegant, user-centric solutions.
+              
             </p>
 
             <div className="flex flex-col gap-4 mt-2">
